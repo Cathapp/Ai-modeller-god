@@ -1,7 +1,0 @@
-fastapi
-uvicorn[standard]
-langchain
-langchain-openai
-langchainhub
-requests
-pydantic
