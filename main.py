@@ -212,7 +212,9 @@ agent_executor = AgentExecutor(agent=agent, tools=tools, verbose=True, handle_pa
 
 app = FastAPI(title="AI Agent — God Simulator")
 
-
+@app.get("/")
+async def root():
+    return {"status": "ok", "docs": "/docs"}
 class AskRequest(BaseModel):
     query: str
 
