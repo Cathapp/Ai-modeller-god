@@ -4,7 +4,7 @@ import requests
 from fastapi import FastAPI
 from pydantic import BaseModel
 
-from langchain.agents import AgentExecutor, create_react_agent
+from langchain_classic.agents import AgentExecutor, create_react_agent
 from langchain.tools import tool
 from langchain_openai import ChatOpenAI
 from langchain_core.prompts import PromptTemplate
